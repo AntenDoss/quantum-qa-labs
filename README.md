@@ -3,8 +3,11 @@ Hands-on Python, Qiskit, and Post-Quantum Cryptography (PQC) testing experiments
 
 Labs in This Repository
 
-01_complex_numbers_statevector.ipynb: Validating quantum amplitude normalization (|α|² + |β|² = 1) and failure modes using Qiskit Statevector. (Accompanies Article 1: Why Quantum Computing Needs Complex Numbers)
+01_complex_numbers_statevector.ipynb: Validating quantum amplitude normalization (|α|² + |β|² = 1) and failure modes using Qiskit Statevector. 
+(Accompanies Article 1: Why Quantum Computing Needs Complex Numbers)
+
 dev.to link : https://dev.to/antendoss/why-quantum-computing-needs-complex-numbers-explained-in-15-lines-of-python-2k6o
+medium.com link : https://medium.com/@antendoss/why-quantum-computing-needs-complex-numbers-explained-in-15-lines-of-python-f86e25359723?postPublishedType=initial
 
 02_phase_and_rsa_threat.ipynb (Coming Soon): Visual and code walkthrough of quantum phase interference.
 
